@@ -72,11 +72,11 @@ Curated, high-signal references. Prefer primary sources (official docs) over blo
 
 ## Suggested reading order for THIS module
 
-1. This module's `Theory.md` and `Internals.md` (you're building the mental model).
+1. This module's `02_Theory.md` and `04_Internals.md` (you're building the mental model).
 2. `import this` (Zen of Python) + PEP 20.
 3. PEP 8 (skim — tools enforce it) + the official Tutorial §1–3.
 4. The `dis` docs while doing the bytecode exercises.
 5. David Beazley's GIL talk (30 min, worth every minute).
 6. Bookmark the tooling docs; you'll return constantly.
 
-> **Discipline over consumption:** don't binge resources. Read one thing, *apply* it in an exercise, move on. The `Examples.md` + `CodingExercises.md` in this module already contain everything you need to *do*. Resources are for depth when a specific question arises.
+> **Discipline over consumption:** don't binge resources. Read one thing, *apply* it in an exercise, move on. The `03_Examples.md` + `09_CodingExercises.md` in this module already contain everything you need to *do*. Resources are for depth when a specific question arises.

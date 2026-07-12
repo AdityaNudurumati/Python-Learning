@@ -171,7 +171,7 @@ Take one line: `x = 1 + 2`
    (Modern CPython may *constant-fold* `1 + 2` into `3` at compile time — an optimization; see Internals.)
 4. **Execute on the PVM:** a **stack machine**. `LOAD_CONST 1` pushes 1; `LOAD_CONST 2` pushes 2; `BINARY_OP +` pops both, pushes 3; `STORE_NAME x` pops 3 and binds it to name `x`.
 
-You will *see* real bytecode with the `dis` module in `Internals.md`. This is not abstract — you can inspect every step yourself.
+You will *see* real bytecode with the `dis` module in `04_Internals.md`. This is not abstract — you can inspect every step yourself.
 
 ### The `.pyc` file and `__pycache__`
 

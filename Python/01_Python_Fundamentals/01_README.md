@@ -54,7 +54,7 @@ By the end you will be able to:
   └─────────┘    └──────────┘ └───────────┘  └────────────┘   └──────────┘
 ```
 
-The five pillars, in the order you should read `Theory.md`.
+The five pillars, in the order you should read `02_Theory.md`.
 
 ---
 
@@ -62,16 +62,16 @@ The five pillars, in the order you should read `Theory.md`.
 
 | Order | File | Focus |
 |-------|------|-------|
-| 1 | `Theory.md` | The name→object model is everything. Read it twice. |
-| 2 | `Internals.md` | See `id()`, interning, refcounts with your own eyes. |
-| 3 | `Examples.md` | Type every snippet. Predict output *before* running. |
-| 4 | `CommonMistakes.md` | The aliasing/mutability traps — pre-empt them. |
-| 5 | `BestPractices.md` | Naming, constants, when to use `is`. |
-| 6 | `CheatSheet.md` | Revision. |
-| 7 | `CodingExercises.md` | Build reflexes. |
-| 8 | `InterviewQuestions.md` | `is` vs `==`, mutability — asked constantly. |
-| 9 | `CapstoneProjects.md` | Build the "Object Inspector" capstone. |
-| 10 | `Resources.md` | Deepen. |
+| 1 | `02_Theory.md` | The name→object model is everything. Read it twice. |
+| 2 | `04_Internals.md` | See `id()`, interning, refcounts with your own eyes. |
+| 3 | `03_Examples.md` | Type every snippet. Predict output *before* running. |
+| 4 | `05_CommonMistakes.md` | The aliasing/mutability traps — pre-empt them. |
+| 5 | `06_BestPractices.md` | Naming, constants, when to use `is`. |
+| 6 | `07_CheatSheet.md` | Revision. |
+| 7 | `09_CodingExercises.md` | Build reflexes. |
+| 8 | `08_InterviewQuestions.md` | `is` vs `==`, mutability — asked constantly. |
+| 9 | `10_CapstoneProjects.md` | Build the "Object Inspector" capstone. |
+| 10 | `11_Resources.md` | Deepen. |
 
 ---
 

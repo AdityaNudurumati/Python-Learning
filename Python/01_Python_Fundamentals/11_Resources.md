@@ -32,7 +32,7 @@ Curated, high-signal. Prefer primary sources. Focused on the object model, memor
 
 ## Interactive practice
 
-- **Python Tutor** — https://pythontutor.com/ — *essential for this module.* It visualizes names, objects, and references step by step as your code runs. Paste the `Examples.md` aliasing snippets and watch the arrows. Nothing teaches the memory model faster.
+- **Python Tutor** — https://pythontutor.com/ — *essential for this module.* It visualizes names, objects, and references step by step as your code runs. Paste the `03_Examples.md` aliasing snippets and watch the arrows. Nothing teaches the memory model faster.
 - **Exercism (Python track)** — mentored fundamentals exercises with idiomatic feedback.
 - **RealPython — "Variables in Python"** — https://realpython.com/python-variables/ — solid supplementary reading.
 
@@ -45,10 +45,10 @@ Curated, high-signal. Prefer primary sources. Focused on the object model, memor
 ## Suggested reading order for THIS module
 
 1. Watch **Ned Batchelder's "Facts and Myths about Python names and values"** (30 min) — it front-loads the whole module.
-2. Read this module's `Theory.md` §1–§10, then reproduce the diagrams in **Python Tutor**.
+2. Read this module's `02_Theory.md` §1–§10, then reproduce the diagrams in **Python Tutor**.
 3. Read **Fluent Python** Ch. 6.
-4. Do the `Examples.md` "predict-then-run" section in **Python Tutor**.
+4. Do the `03_Examples.md` "predict-then-run" section in **Python Tutor**.
 5. Skim the official **Execution model** page for `global`/`nonlocal`/LEGB.
-6. Keep **Python Tutor** open through all the `CodingExercises.md` aliasing tasks.
+6. Keep **Python Tutor** open through all the `09_CodingExercises.md` aliasing tasks.
 
 > **The one resource to not skip:** Ned Batchelder's talk + Python Tutor. Together they make the name→object model *visual*, which is exactly how it should be learned.

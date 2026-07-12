@@ -190,4 +190,4 @@ seen.add([1, 2])     # ❌ TypeError: unhashable type: 'list'
 
 ## The root cause of almost all of these
 
-Nearly every mistake here traces to **one misconception: that variables are boxes holding values, and assignment copies.** They're not; it doesn't. Names point at objects; assignment shares references; mutable objects change under all their names. Internalize the name→object model from `Theory.md` and this entire list becomes obvious rather than surprising.
+Nearly every mistake here traces to **one misconception: that variables are boxes holding values, and assignment copies.** They're not; it doesn't. Names point at objects; assignment shares references; mutable objects change under all their names. Internalize the name→object model from `02_Theory.md` and this entire list becomes obvious rather than surprising.

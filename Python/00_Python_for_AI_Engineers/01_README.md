@@ -60,16 +60,16 @@ By the end of this module you will be able to:
 
 | Order | File | What to do |
 |-------|------|-----------|
-| 1 | `Theory.md` | Read slowly. This is the conceptual core. |
-| 2 | `Internals.md` | Read after Theory to see the machine underneath. |
-| 3 | `Examples.md` | Type every command. Set up your real environment now. |
-| 4 | `BestPractices.md` | Configure your tools to match this. |
-| 5 | `CommonMistakes.md` | Pre-empt the traps before you hit them. |
-| 6 | `CheatSheet.md` | Bookmark. Return to it constantly. |
-| 7 | `CodingExercises.md` | Do the setup + tooling exercises. |
-| 8 | `InterviewQuestions.md` | Answer aloud. Write the answers. |
-| 9 | `CapstoneProjects.md` | Build the "Project Bootstrapper" capstone. |
-| 10 | `Resources.md` | Bookmark the canonical references. |
+| 1 | `02_Theory.md` | Read slowly. This is the conceptual core. |
+| 2 | `04_Internals.md` | Read after Theory to see the machine underneath. |
+| 3 | `03_Examples.md` | Type every command. Set up your real environment now. |
+| 4 | `06_BestPractices.md` | Configure your tools to match this. |
+| 5 | `05_CommonMistakes.md` | Pre-empt the traps before you hit them. |
+| 6 | `07_CheatSheet.md` | Bookmark. Return to it constantly. |
+| 7 | `09_CodingExercises.md` | Do the setup + tooling exercises. |
+| 8 | `08_InterviewQuestions.md` | Answer aloud. Write the answers. |
+| 9 | `10_CapstoneProjects.md` | Build the "Project Bootstrapper" capstone. |
+| 10 | `11_Resources.md` | Bookmark the canonical references. |
 
 ---
 

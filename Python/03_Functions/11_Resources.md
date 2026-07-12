@@ -48,9 +48,9 @@ Curated, high-signal. Primary sources first.
 ## Suggested reading order for THIS module
 
 1. Official **Tutorial §4.7–4.9** (arguments, lambda, defaults).
-2. This module's `Theory.md`; reproduce the closure/late-binding examples in **Python Tutor**.
+2. This module's `02_Theory.md`; reproduce the closure/late-binding examples in **Python Tutor**.
 3. **Fluent Python** Ch. 9 (decorators & closures) — the best written treatment.
-4. Read `Internals.md` here and run the `dis`/`__closure__`/`gi_frame` snippets.
+4. Read `04_Internals.md` here and run the `dis`/`__closure__`/`gi_frame` snippets.
 5. **Fluent Python** Ch. 17 (generators) + skim **David Beazley's generators talk**.
 6. `functools` and `itertools` docs — skim, then use them in the exercises.
 

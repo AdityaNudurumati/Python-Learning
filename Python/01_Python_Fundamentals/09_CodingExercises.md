@@ -149,4 +149,4 @@ Solve, then state time/space complexity (formalized in Module 13).
 - **LeetCode warm-ups:** test edge cases — 0, negatives, empty input, single element, max/min int.
 - Don't look up answers before a genuine attempt. Struggle first; it's where the model forms.
 
-**Mastery bar for Module 01:** you can do R3 (object inspector) from scratch and correctly predict every output in the "predict-then-run" section of `Examples.md`.
+**Mastery bar for Module 01:** you can do R3 (object inspector) from scratch and correctly predict every output in the "predict-then-run" section of `03_Examples.md`.

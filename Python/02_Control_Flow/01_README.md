@@ -59,16 +59,16 @@ By the end you will be able to:
 
 | Order | File | Focus |
 |-------|------|-------|
-| 1 | `Theory.md` | Branching, loops, iteration protocol, match. |
-| 2 | `Examples.md` | Type each; predict output. |
-| 3 | `Internals.md` | How `for` really works (iterators + bytecode). |
-| 4 | `CommonMistakes.md` | Off-by-one, infinite loops, mutation-during-iteration. |
-| 5 | `BestPractices.md` | Pythonic looping; when to use `match`. |
-| 6 | `CheatSheet.md` | Revision. |
-| 7 | `CodingExercises.md` | Patterns, grids, FizzBuzz-family, LeetCode. |
-| 8 | `InterviewQuestions.md` | loop-else, match, complexity. |
-| 9 | `CapstoneProjects.md` | Build the "Text Adventure Engine" capstone. |
-| 10 | `Resources.md` | Deepen. |
+| 1 | `02_Theory.md` | Branching, loops, iteration protocol, match. |
+| 2 | `03_Examples.md` | Type each; predict output. |
+| 3 | `04_Internals.md` | How `for` really works (iterators + bytecode). |
+| 4 | `05_CommonMistakes.md` | Off-by-one, infinite loops, mutation-during-iteration. |
+| 5 | `06_BestPractices.md` | Pythonic looping; when to use `match`. |
+| 6 | `07_CheatSheet.md` | Revision. |
+| 7 | `09_CodingExercises.md` | Patterns, grids, FizzBuzz-family, LeetCode. |
+| 8 | `08_InterviewQuestions.md` | loop-else, match, complexity. |
+| 9 | `10_CapstoneProjects.md` | Build the "Text Adventure Engine" capstone. |
+| 10 | `11_Resources.md` | Deepen. |
 
 ---
 

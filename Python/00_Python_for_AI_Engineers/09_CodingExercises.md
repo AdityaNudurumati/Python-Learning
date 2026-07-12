@@ -29,7 +29,7 @@ Module 00 is about *environment mastery and the execution model*, so most exerci
 **Check:** Both environments have identical package versions. Open `requirements.txt` and read it.
 
 ### B6 — See the tokens
-**Task:** Run the `tokenize` snippet from Internals.md on `for i in range(3): print(i)`.
+**Task:** Run the `tokenize` snippet from 04_Internals.md on `for i in range(3): print(i)`.
 **Check:** You can point to the `INDENT`/`NEWLINE` tokens and explain why whitespace is syntactic.
 
 ### B7 — See the AST
@@ -113,7 +113,7 @@ Module 00 is about *environment mastery and the execution model*, so most exerci
 ## Real-world exercises
 
 ### R1 — Bootstrap a real project skeleton
-**Task:** Create the `src/` layout from BestPractices.md, with `pyproject.toml`, `.gitignore`, `.pre-commit-config.yaml`, a `src/pkg/__init__.py`, and a trivial `tests/test_smoke.py`. Install pre-commit.
+**Task:** Create the `src/` layout from 06_BestPractices.md, with `pyproject.toml`, `.gitignore`, `.pre-commit-config.yaml`, a `src/pkg/__init__.py`, and a trivial `tests/test_smoke.py`. Install pre-commit.
 **Check:** `pre-commit run --all-files` passes; a bad commit is blocked.
 
 ### R2 — Reproducible ML-style environment
@@ -147,6 +147,6 @@ These preview Modules 12–13. Solve with plain Python; focus on getting *correc
 
 ## Solutions & self-grading
 
-Solutions for the setup exercises are the commands in `Examples.md`. For the LeetCode warm-ups, write your solution, then verify with a few inputs including edge cases (empty string, single element, negative number). **Do not look up answers before attempting** — struggling is where learning happens.
+Solutions for the setup exercises are the commands in `03_Examples.md`. For the LeetCode warm-ups, write your solution, then verify with a few inputs including edge cases (empty string, single element, negative number). **Do not look up answers before attempting** — struggling is where learning happens.
 
 **Module 00 mastery bar:** you can do R1, R2, and R3 from an empty folder without notes.

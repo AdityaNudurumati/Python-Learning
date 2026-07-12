@@ -31,21 +31,23 @@ This is not a tutorial. It is a **curriculum**. Every module is written like a p
 
 ## Repository layout
 
-Each module folder contains these 11 files:
+Each module folder contains these 11 files. **They are numbered in the exact order you should study them** — just open them top to bottom:
 
-| File | Purpose |
-|------|---------|
-| `README.md` | Module overview, learning objectives, prerequisites, roadmap |
-| `Theory.md` | Deep conceptual explanations with diagrams and internals |
-| `Examples.md` | Runnable, annotated code for every concept |
-| `CheatSheet.md` | Dense quick-reference for revision & interviews |
-| `BestPractices.md` | How senior engineers actually write this code |
-| `Internals.md` | CPython behavior, memory, bytecode, GC, performance |
-| `CommonMistakes.md` | The traps, why they happen, how to avoid them |
-| `InterviewQuestions.md` | Conceptual + coding questions with model answers |
-| `CodingExercises.md` | Beginner → Advanced → Real-world → LeetCode-style |
-| `CapstoneProjects.md` | Project ladder: 10 beginner → 1 enterprise capstone |
-| `Resources.md` | Curated books, docs, papers, talks, courses |
+| Order | File | Purpose |
+|-------|------|---------|
+| 1 | `01_README.md` | Module overview, learning objectives, prerequisites, roadmap |
+| 2 | `02_Theory.md` | Deep conceptual explanations with diagrams and internals |
+| 3 | `03_Examples.md` | Runnable, annotated code for every concept |
+| 4 | `04_Internals.md` | CPython behavior, memory, bytecode, GC, performance |
+| 5 | `05_CommonMistakes.md` | The traps, why they happen, how to avoid them |
+| 6 | `06_BestPractices.md` | How senior engineers actually write this code |
+| 7 | `07_CheatSheet.md` | Dense quick-reference for revision & interviews |
+| 8 | `08_InterviewQuestions.md` | Conceptual + coding questions with model answers |
+| 9 | `09_CodingExercises.md` | Beginner → Advanced → Real-world → LeetCode-style |
+| 10 | `10_CapstoneProjects.md` | Project ladder: 10 beginner → 1 enterprise capstone |
+| 11 | `11_Resources.md` | Curated books, docs, papers, talks, courses |
+
+> **How to study a module:** open `01_README.md` first, then work straight down the numbered files to `11_Resources.md`. The numbers *are* the learning path.
 
 ---
 

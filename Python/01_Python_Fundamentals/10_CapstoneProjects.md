@@ -54,7 +54,7 @@ An educational CLI + library that takes short Python snippets and *explains the 
 
 **Functional**
 - `pymodel trace "<code>"` — execute a snippet line by line and, after each line, show every live name, the object it points to (with `id`), whether objects are shared (aliased), and whether each is mutable/immutable.
-- `pymodel diagram "<code>"` — render an ASCII name→object diagram (like the ones in `Internals.md`).
+- `pymodel diagram "<code>"` — render an ASCII name→object diagram (like the ones in `04_Internals.md`).
 - `pymodel identity "<expr1>" "<expr2>"` — report `is` and `==` and explain the difference (including interning).
 - `pymodel scope "<code>"` — analyze the snippet and report the LEGB resolution of each name.
 - `pymodel size "<expr>"` — report `sys.getsizeof`, type, mutability, hashability, truthiness.

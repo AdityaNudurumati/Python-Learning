@@ -43,10 +43,10 @@ Curated, high-signal. Primary sources first.
 ## Suggested reading order for THIS module
 
 1. Official **Tutorial §4** (control flow) end to end.
-2. This module's `Theory.md`, then reproduce the `for/else` prime example in **Python Tutor**.
+2. This module's `02_Theory.md`, then reproduce the `for/else` prime example in **Python Tutor**.
 3. **PEP 636** (pattern matching tutorial) — the friendliest `match` explanation.
 4. Watch **Hettinger's "Idiomatic Python"** talk.
-5. Read this module's `Internals.md` and run the `dis` snippets to *see* `FOR_ITER`.
+5. Read this module's `04_Internals.md` and run the `dis` snippets to *see* `FOR_ITER`.
 6. Practice on **LeetCode Top 150** early problems + a few **Advent of Code** days.
 
 > **The highest-leverage resources here:** Hettinger's idiomatic-Python talk (for *how to loop like a pro*) and PEP 636 (for `match`). Together they cover the two things interviewers most want to see: Pythonic iteration and modern pattern matching.

@@ -332,7 +332,7 @@ In VS Code, set a red breakpoint dot in the gutter and press F5 — same idea, g
 
 ---
 
-## 13. Inspecting the pipeline yourself (teaser for Internals.md)
+## 13. Inspecting the pipeline yourself (teaser for 04_Internals.md)
 
 ```python
 >>> import dis
@@ -342,7 +342,7 @@ In VS Code, set a red breakpoint dot in the gutter and press F5 — same idea, g
               STORE_NAME               0 (x)
               RETURN_CONST             1 (None)
 ```
-You just saw the **bytecode** from Theory §5, and witnessed **constant folding**. `Internals.md` goes deep on this.
+You just saw the **bytecode** from Theory §5, and witnessed **constant folding**. `04_Internals.md` goes deep on this.
 
 ---
 
@@ -355,4 +355,4 @@ You just saw the **bytecode** from Theory §5, and witnessed **constant folding*
 5. `pip freeze > requirements.txt` and read the file.
 6. Run `dis.dis("x = 1 + 2")` and stare at the bytecode.
 
-Do these six and your workshop is real. Now proceed to `Internals.md`.
+Do these six and your workshop is real. Now proceed to `04_Internals.md`.

@@ -8,7 +8,7 @@ This file makes the abstract pipeline *concrete*. You will run commands that exp
 
 ```
  SOURCE ──tokenize──▶ TOKENS ──parse──▶ AST ──compile──▶ BYTECODE ──run──▶ PVM
-   .py       │           │       │        │        │         │      │
+   .py       │           │       │        │        │         │        │
    file   tokenize    token     ast     compile()  code    dis     ceval.c
           module      stream    module              object  module  (the loop)
 ```
@@ -172,7 +172,7 @@ This uniform object model is *why* Python can be so dynamic — functions, class
 >>> a = 257; b = 257
 >>> a is b       # often False — 257 is not cached; two distinct objects
 ```
-`is` compares *identity* (same object), `==` compares *value*. Confusing them is a top beginner bug (see `CommonMistakes.md`).
+`is` compares *identity* (same object), `==` compares *value*. Confusing them is a top beginner bug (see `05_CommonMistakes.md`).
 
 ---
 

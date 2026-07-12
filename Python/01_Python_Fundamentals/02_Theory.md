@@ -260,7 +260,7 @@ CPython pre-creates ("interns") small integers **−5 to 256** and many short st
 a = 256; b = 256;  a is b   # True  (cached)
 a = 257; b = 257;  a is b   # often False (not cached)
 ```
-This is a CPython *implementation detail*, not a language guarantee. Never rely on it. (Internals.md shows it live.)
+This is a CPython *implementation detail*, not a language guarantee. Never rely on it. (04_Internals.md shows it live.)
 
 ---
 

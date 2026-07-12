@@ -59,16 +59,16 @@ By the end you will be able to:
 
 | Order | File | Focus |
 |-------|------|-------|
-| 1 | `Theory.md` | Read fully — closures/decorators/generators are dense. |
-| 2 | `Examples.md` | Type each; build a real decorator and generator. |
-| 3 | `Internals.md` | Cells, code objects, frames, generator state machine. |
-| 4 | `CommonMistakes.md` | Mutable defaults, late binding, `@wraps`, exhausted generators. |
-| 5 | `BestPractices.md` | Signatures, when lambda/decorator/generator. |
-| 6 | `CheatSheet.md` | Revision. |
-| 7 | `CodingExercises.md` | Decorators, generators, recursion, LeetCode. |
-| 8 | `InterviewQuestions.md` | Closures, decorators, generators — heavily tested. |
-| 9 | `CapstoneProjects.md` | Build the "Mini Web Framework" capstone. |
-| 10 | `Resources.md` | Deepen. |
+| 1 | `02_Theory.md` | Read fully — closures/decorators/generators are dense. |
+| 2 | `03_Examples.md` | Type each; build a real decorator and generator. |
+| 3 | `04_Internals.md` | Cells, code objects, frames, generator state machine. |
+| 4 | `05_CommonMistakes.md` | Mutable defaults, late binding, `@wraps`, exhausted generators. |
+| 5 | `06_BestPractices.md` | Signatures, when lambda/decorator/generator. |
+| 6 | `07_CheatSheet.md` | Revision. |
+| 7 | `09_CodingExercises.md` | Decorators, generators, recursion, LeetCode. |
+| 8 | `08_InterviewQuestions.md` | Closures, decorators, generators — heavily tested. |
+| 9 | `10_CapstoneProjects.md` | Build the "Mini Web Framework" capstone. |
+| 10 | `11_Resources.md` | Deepen. |
 
 ---
 

@@ -116,7 +116,7 @@ Different projects need different Python versions. Declare `requires-python = ">
 
 ## 10. Profile before optimizing
 
-"Premature optimization is the root of all evil." Measure with `timeit`/`cProfile` (Internals.md) *before* rewriting anything. In AI code, the bottleneck is almost always data loading or the GPU — not your Python loop. Optimize where the profiler points, not where you guess.
+"Premature optimization is the root of all evil." Measure with `timeit`/`cProfile` (04_Internals.md) *before* rewriting anything. In AI code, the bottleneck is almost always data loading or the GPU — not your Python loop. Optimize where the profiler points, not where you guess.
 
 ## 11. Read the standard library first
 

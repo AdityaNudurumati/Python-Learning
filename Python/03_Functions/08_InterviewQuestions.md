@@ -108,7 +108,7 @@ fns = [lambda i=i: i for i in range(3)]     # returns [0,1,2]
 ```
 
 **🔴 Q21. Write a `@timed` decorator that also works on methods and preserves the return value.**
-> (See Examples.md #10 — `*args, **kwargs` naturally handles `self`; `@wraps` preserves metadata.)
+> (See 03_Examples.md #10 — `*args, **kwargs` naturally handles `self`; `@wraps` preserves metadata.)
 
 **🟡 Q22. Write a generator that yields lines of a file lazily and why it matters.**
 ```python
