@@ -320,6 +320,107 @@ d = {[1, 2]: "no"}     # TypeError: unhashable type: 'list'
 
 ---
 
+## 10.5 What happens to the old object? — references & garbage collection
+
+Once you accept that variables hold **references** (not values), a natural question follows: *when I reassign a variable, what happens to the object it used to point at?* Understanding this is exactly how you understand dynamic typing and memory. Let's walk through it step by step. (The full machinery — reference counting + the cyclic collector — is [Module 09](../09_Python_Internals/); this is the intuition.)
+
+### Step 1 — initially
+```python
+x = 10
+```
+Python creates an integer object and `x` stores a **reference** (address) to it:
+```
+   Variable
+   x ───────▶ [ Integer Object: 10 ]
+```
+
+### Step 2 — reassign
+```python
+x = "Python"
+```
+Python creates a **new** string object and points `x` at it:
+```
+   Variable
+   x ───────▶ [ String Object: "Python" ]
+
+              [ Integer Object: 10 ]   ← still exists, but nothing points to it
+```
+Notice: the integer object `10` still exists in memory, but **nothing refers to it anymore**. It is now an **unreachable object** (garbage).
+
+### Step 3 — why isn't it removed instantly?
+Python doesn't necessarily delete it the microsecond it becomes unreferenced. Memory is managed by **garbage collection (GC)**. Python's question is:
+
+> *"Is any variable or object still referring to this object?"*
+
+If the answer is **No**, Python is free to reclaim its memory.
+```
+   Before GC                     After GC
+   x ─────▶ "Python"             x ─────▶ "Python"
+            10  ← nobody here              (memory for 10 released)
+```
+
+### What if another variable also points to it?
+```python
+x = 10
+y = x
+```
+```
+      x ─┐
+         ▼
+       [ 10 ]
+         ▲
+      y ─┘
+```
+Now reassign only `x`:
+```python
+x = "Python"
+```
+```
+   x ─────▶ "Python"
+   y ─────▶ 10          ← still referenced by y!
+```
+The integer `10` **cannot** be reclaimed, because `y` still uses it. **Only when no references remain** can Python reclaim an object. (This is literally reference counting: the object's count of references drops to 0 → it's freed.)
+
+### The "bytes" picture — is that memory wasted?
+Suppose (just for illustration) an integer object takes 2 bytes and a string takes 4:
+```python
+x = 10          # x ──▶ Integer (2 bytes)
+x = "Hello"     # x ──▶ String (4 bytes) ;  Integer (2 bytes) now unused
+```
+Those 2 bytes are **not permanently wasted**. After GC, Python marks that region **free** so it can be reused by future objects:
+```
+   Before             After GC
+   +---------+        +---------+
+   | Integer |   →    |  FREE   |   ← the next object may reuse this space
+   +---------+        +---------+
+```
+
+### Does Python always create a *new* object on reassignment?
+For **immutable** types (`int`, `str`, `tuple`, `bool`, `float`, `frozenset`, `bytes`): **yes** — you can't change the object, so reassignment points the name at a *different* object.
+```python
+x = 10          # x ──▶ 10
+x = 20          # x ──▶ 20 ;  10 now unreferenced → eligible for GC
+```
+
+### The exception — mutable objects
+For **mutable** types (`list`, `dict`, `set`), an in-place operation does **not** create a new object — it modifies the existing one:
+```python
+nums = [1, 2, 3]     # nums ──▶ [1, 2, 3]
+nums.append(4)       # nums ──▶ [1, 2, 3, 4]   (SAME object, mutated in place)
+```
+The variable still points to the same object; only its *contents* changed. (This is exactly why aliasing bites with mutables — §10.)
+
+### Summary of the memory model
+- Variables hold **references**, not the actual values.
+- Reassigning a variable usually points it at a **different** object (and, for immutables, that's the *only* way to "change" it).
+- The **old** object stays in memory *only if something still references it*.
+- When **no references remain**, the object becomes eligible for **garbage collection**, and Python eventually reclaims its memory **for reuse**.
+- This **automatic memory management** is a big reason Python is convenient — you don't manually `free()` memory as you would in C.
+
+> **Depth pointer:** *how* Python knows the reference count hit zero (reference counting), and how it catches **reference cycles** that counting alone can't, is the subject of [Module 09 — Python Internals](../09_Python_Internals/). For now, the intuition above is exactly right.
+
+---
+
 ## 11. Namespaces and scope (LEGB)
 
 **Definition.** A **namespace** is a mapping from names to objects — literally a dictionary. When you write `x = 5`, you add the entry `"x" → <object 5>` to the *current* namespace.
